@@ -1,0 +1,65 @@
+[
+  {
+    "title": "Test",
+    "owner": "Hallgato",
+    "visibility": "Private",
+    "images": [
+      {
+        "name": "moodle-exam-1.png",
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "name": "moodle-exam-2.png",
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "name": "moodle-exam-2.png",
+        "width": 1920,
+        "height": 1080
+      }
+    ]
+  },
+  {
+    "title": "Memes",
+    "owner": "Hallgato",
+    "visibility": "Public",
+    "images": [
+      {
+        "name": "pepe.png",
+        "width": 700,
+        "height": 500
+      },
+      {
+        "name": "hide-the-pain-harold.png",
+        "width": 500,
+        "height": 1000
+      }
+    ]
+  },
+  {
+    "title": "Resources",
+    "owner": "Oktato",
+    "visibility": "Staff",
+    "images": [
+      {
+        "name": "UML.png",
+        "width": 500,
+        "height": 400
+      }
+    ]
+  },
+  {
+    "title": "Photos",
+    "owner": "Teszt Elek",
+    "visibility": "Private",
+    "images": [
+      {
+        "name": "scrum.jpg",
+        "width": 700,
+        "height": 500
+      }
+    ]
+  }
+]
